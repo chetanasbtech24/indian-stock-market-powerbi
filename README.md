@@ -12,7 +12,8 @@ The Power BI report contains three pages. The screenshots below show the current
 
 ### Page 1 — Market Overview
 
-![Market Overview Dashboard](assets/market-overview.jpeg)
+<img width="1152" height="646" alt="image" src="https://github.com/user-attachments/assets/371e9df2-2717-4599-868f-9c729eba3f48" />
+
 
 Provides a high-level summary of the selected stock basket.
 
@@ -44,7 +45,7 @@ Provides a high-level summary of the selected stock basket.
 
 ### Page 2 — Company & Sector Analysis
 
-![Company and Sector Analysis Dashboard](assets/company-sector-analysis.jpeg)
+<img width="1150" height="649" alt="image" src="https://github.com/user-attachments/assets/6541a3ea-81ed-492a-b2ba-fe86db776b49" />
 
 Enables company-level and sector-level comparisons.
 
@@ -64,7 +65,7 @@ Enables company-level and sector-level comparisons.
 
 ### Page 3 — Investment & Risk Insights
 
-![Investment and Risk Insights Dashboard](assets/investment-risk-insights.jpeg)
+<img width="1150" height="649" alt="image" src="https://github.com/user-attachments/assets/9ff14e3a-2e74-46fd-af3c-5db72fdc4ed0" />
 
 Focuses on returns, consistency, volatility, and risk-adjusted performance.
 
